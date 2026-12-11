@@ -6,6 +6,8 @@
 - **技术**：Python · TypeScript / React · Swift / SwiftUI · Node.js · Docker · Linux 服务器运维 · 大模型 API · Agent 与 MCP 工具编排
 - **背景**：开发之外也做新媒体运营和影视制作，能把技术方案讲成业务听得懂的话
 
+> 工作经历和企业项目（全球市场调研、跨国门店数字化、海外达人 CRM 等）见个人网站 **[kang-kang.com](https://kang-kang.com)**；这里放的是工作之外自己做的项目。
+>
 > 下面的仓库都是私有的。面试时可以现场演示，也可以临时开放只读权限。
 
 ---
